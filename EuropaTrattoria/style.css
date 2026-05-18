@@ -1,0 +1,50 @@
+body { /* Cor de fundo da página*/
+    background-color: #f5f0eb; 
+}
+
+
+/*estilizando os textos do título e subtítulo das páginas */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;       
+    text-align: center;
+    color: #6b1a2a;
+}
+
+h2, h3 {    
+    color: #8b2535;
+    text-align: left;
+    font-size: 20px;       
+    text-transform: uppercase;
+}
+
+p {                     /*seletor de tag*/
+    font-size: 16px;
+}
+
+ul { /*estilização de listas com estilo circle */
+    list-style-type: circle;
+    padding-left: 20px;
+}
+
+ol { /*estilização de listas com algarismos romanos maiúsculos*/
+    list-style-type: upper-roman;
+    padding-left: 20px;
+}
+
+.pratos {               /*seletor de classe e utilizando box model */
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0px;
+    border: 2px solid #6b1a2a;
+    border-radius: 8px;
+}
+
+footer h2 {       /*alterando a cor do footer especificamente para não utilizar a mesma definida em h2 */
+    color: white;
+}
+
+#contato {
+    background-color: #6b1a2a;
+    color: white;
+}
